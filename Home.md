@@ -11,6 +11,7 @@ Install Github for desktop and sign in to your Github account.
 Clone the repository using the URL from device.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/6th.png)
 Check the current repository and create a new file at the same location. 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/6th.png)
 Push to the Origin.
 For further webProgramming, We have Installed JetBrains.
 Select Javascript IDE and Install webstorm.
