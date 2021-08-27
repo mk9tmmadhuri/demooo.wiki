@@ -1,2 +1,14 @@
 Welcome to the demooo wiki!
 Firstly, sign in to your GitHub account if you have any or sign up for a new GitHub account.
+Create a repository.
+Select public as a repository. Then click on create a repository.
+If you select the add a readme file while creating a repository, then we need not to create a readme file. Otherwise create a readme file.
+Install Github for desktop and sign in to your Github account.
+Clone the repository using the URL from device.
+Check the current repository and create a new file at the same location. 
+Push to the Origin.
+For further webProgramming, We have Installed JetBrains.
+Select Javascript IDE and Install webstorm.
+Set up Webstorm by choosing a path and configure with options.
+Accept the user agreement.
+For Instance, created a sample project in HTML using Webstorm.
