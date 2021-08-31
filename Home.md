@@ -22,6 +22,7 @@ Created a branch and modify the text file and made the pull request. Create an i
 ![](https://github.com/mk9tmmadhuri/demooo/blob/branch-1/ICP1/27.png)
 
 Fork the angular file from lesson-1
+![](https://github.com/mk9tmmadhuri/demooo/blob/branch-1/ICP1/25.png)
 
 For further webProgramming, We have Installed JetBrains. Select Javascript IDE and Install webstorm. Set up Webstorm by choosing a path and configure with options. Accept the user agreement.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/13th.png)
