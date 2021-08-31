@@ -17,6 +17,10 @@ Check the current repository and create a new file at the same location and push
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/10.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/11th.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/12th.png)
+Created a branch and modify the text file and made the pull request. Create an issue
+
+Fork the angular file from lesson-1
+
 For further webProgramming, We have Installed JetBrains. Select Javascript IDE and Install webstorm. Set up Webstorm by choosing a path and configure with options. Accept the user agreement.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/13th.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/master-branch/ICP1/14th.png)
