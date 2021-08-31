@@ -3,7 +3,7 @@ Firstly, sign in to your GitHub account if you have any or sign up for a new Git
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/1st.png)
 Create a repository.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/2nd.png)
-Select public as a repository. Then click on create a repository.
+Select repository as "public". Then click on create a repository.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/3rd.png)
 If you select the add a readme file while creating a repository, then we need not to create a readme file. Otherwise create a readme file.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/4th.png)
