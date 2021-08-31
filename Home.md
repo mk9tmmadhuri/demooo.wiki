@@ -13,11 +13,8 @@ Clone the repository using the URL from device.
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/7th.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/8th.png)
 
-Check the current repository and create a new file at the same location. 
+Check the current repository and create a new file at the same location and push to the origin. 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP1/10.png)
-
-
-Push to the Origin.
 
 
 For further webProgramming, We have Installed JetBrains.
