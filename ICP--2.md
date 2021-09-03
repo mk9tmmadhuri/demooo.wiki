@@ -5,7 +5,6 @@ Here is the snap of HTML code. I have used different images and also added a vid
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/html%20code.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/html%202.png)
 My webpage is as shown
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/task-2.png)
 
 In the second task, I have designed a color grid using grid-class container with 4 pixel margins and 9 different colors.
 I have attached the code snap for reference
