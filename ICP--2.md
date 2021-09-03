@@ -17,3 +17,4 @@ In the final task, I have created a google static webpage with most recently use
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/ghp1.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/ghp2.png)
 The outcome of my page is as follows:
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/task%203.png)
