@@ -14,6 +14,6 @@ I have attached the code snap for reference
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/task-1.png)
 
 In the final task, I have created a google static webpage with most recently used tabs and a speech recognition button. It has also have a profile Icon with gmail button. It looks exactly like a Google home page. The snaps of my google home page code is as shown:
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/ghp2.png)
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/ghp1.png)
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP2/ghp2.png)
 The outcome of my page is as follows:
