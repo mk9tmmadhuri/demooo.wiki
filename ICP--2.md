@@ -1,0 +1,8 @@
+Welcome to ICP-2
+In this module we are gonna design the webpage and styles to that page using HTML and CSS.
+In the first task, I just designed the HTML webpage using webstorm by adding almost all attributes in HTML. This is the basic static webpage. I just used baic styling like adding margins and justifying the content.
+
+In the second task, I have designed a color grid using grid-class container with 4 pixel margins and 9 different colors. The outcome of my sheet is as follows:
+
+
+In the final task, I have created a google static webpage with most recently used tabs and a speech recognition button. It has also have a profile Icon with gmail button. It looks exactly like a Google home page. The outcome of my page is as follows:
