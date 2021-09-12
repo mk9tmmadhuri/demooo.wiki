@@ -29,6 +29,10 @@ In step 2, I just added images of my choice and used my github links as a refere
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/10.PNG)
 
+The CSS of my webpage is as follows:
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/11.PNG)
+
 
 
 The outcome of my RWD is as follows:
