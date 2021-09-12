@@ -20,6 +20,8 @@ The outcome of my task is as follows:
 
 
 
+
+
 Task-2:
  In this task, we designed a responsive web page. I have installed source code from In class module from the canvas. I have made some chnages according to my profile.
 
