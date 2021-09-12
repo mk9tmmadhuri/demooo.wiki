@@ -36,6 +36,8 @@ The CSS of my webpage is as follows:
 The outcome of my RWD is as follows:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/7.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/8.PNG)
  
 
  
