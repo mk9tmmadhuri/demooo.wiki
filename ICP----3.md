@@ -1,7 +1,7 @@
 In this ICP, we have done 2 tasks. They are creating a responsive web page and developing a game using javascript.
 In task-1:
 I have created a rock paper scissor game using javascript. Firstly, I have created a HTML webpage and attached images according to the task.
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/01.PNG)
 In step 2, I have written a stylesheet using CSS and attached in the input HTML file as external stylesheet using link attribute.
 
 In step 3, I have downloaded bootstrap using internet.
