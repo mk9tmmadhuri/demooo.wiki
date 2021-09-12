@@ -18,9 +18,7 @@ In step 4, I attested javascript file using link attribute.
 
 The outcome of my task is as follows:
 
-
-
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/5.PNG)
 
 Task-2:
  In this task, we designed a responsive web page. I have installed source code from In class module from the canvas. I have made some chnages according to my profile.
