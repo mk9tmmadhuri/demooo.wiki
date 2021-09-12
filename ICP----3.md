@@ -1,0 +1,24 @@
+In this ICP, we have done 2 tasks. They are creating a responsive web page and developing a game using javascript.
+In task-1:
+I have created a rock paper scissor game using javascript. Firstly, I have created a HTML webpage and attached images according to the task.
+
+In step 2, I have written a stylesheet using CSS and attached in the input HTML file as external stylesheet using link attribute.
+
+In step 3, I have downloaded bootstrap using internet.
+
+In step 4, I attested javascript file using link attribute.
+
+The outcome of my task is as follows:
+
+
+Task-2:
+ In this task, we designed a responsive web page. I have installed source code from In class module from the canvas. I have made some chnages according to my profile.
+
+
+In step 2, I just added images of my choice and used my github links as a reference of that image. 
+
+
+The outcome of my RWD is as follows:
+ 
+
+ 
