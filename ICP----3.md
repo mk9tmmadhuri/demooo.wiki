@@ -25,10 +25,10 @@ The outcome of my task is as follows:
 Task-2:
  In this task, we designed a responsive web page. I have installed source code from In class module from the canvas. I have made some chnages according to my profile.
 
-
-
-
 In step 2, I just added images of my choice and used my github links as a reference of that image. 
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/10.PNG)
+
 
 
 The outcome of my RWD is as follows:
