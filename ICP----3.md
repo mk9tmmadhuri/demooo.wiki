@@ -10,15 +10,14 @@ In step 2, I have written a stylesheet using CSS and attached in the input HTML 
 
 In step 3, I have downloaded bootstrap using internet.
 
-
-
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/4.PNG)
 
 In step 4, I attested javascript file using link attribute.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%203/wiki%20images/3.PNG)
 
 The outcome of my task is as follows:
+
 
 
 Task-2:
