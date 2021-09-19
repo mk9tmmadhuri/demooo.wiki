@@ -23,4 +23,6 @@ The code is as follows:
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/html%202.PNG)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/css1.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/css%202.PNG)
  
