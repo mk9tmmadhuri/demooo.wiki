@@ -14,6 +14,8 @@ I have installed the JQUERY library and written a javascript file for hover effe
 
 The result of the TAsk 1 is as shown:
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/t1.PNG)
+
 
 
 TASK 2:
