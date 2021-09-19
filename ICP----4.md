@@ -19,4 +19,6 @@ The result of the TAsk 1 is as shown:
 TASK 2:
 In this task, I have created a GITHUB USER FINDER webpage showing the user details if we found any. If the entered username is not available or incorrect it shows user not found prompt.
 The code is as follows:
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/html%202.PNG)
  
