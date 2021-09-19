@@ -32,6 +32,8 @@ The code is as follows:
  
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/js%202.PNG)
 
+The ouput of task 1 is as follows:
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/t2i.PNG)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/t22.PNG)
