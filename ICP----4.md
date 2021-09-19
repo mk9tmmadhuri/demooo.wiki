@@ -1,0 +1,20 @@
+In this ICP, I have done two tasks.
+Task 1:
+In this Task, I have created a Hover image effect. Firstly, I have taken the source code of CSS and HTML from the source code provided by the instructor. The HTML and CSS code is as follows:
+
+
+
+
+I have installed the JQUERY library and written a javascript file for hover effect of images. The javascript code is as follows:
+
+
+
+
+The result of the TAsk 1 is as shown:
+
+
+
+TASK 2:
+In this task, I have created a GITHUB USER FINDER webpage showing the user details if we found any. If the entered username is not available or incorrect it shows user not found prompt.
+The code is as follows:
+ 
