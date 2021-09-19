@@ -3,6 +3,8 @@ Task 1:
 In this Task, I have created a Hover image effect. Firstly, I have taken the source code of CSS and HTML from the source code provided by the instructor. The HTML and CSS code is as follows:
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/htmlh.PNG)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%204/wiki%20images/css%20h.PNG)
+
 
 
 I have installed the JQUERY library and written a javascript file for hover effect of images. The javascript code is as follows:
