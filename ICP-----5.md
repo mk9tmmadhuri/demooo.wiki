@@ -10,13 +10,19 @@ The output of the task is as shown:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/Application.png)
 
+The completion of task is represented by a strike through it.
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/completing%20task.png)
 
 
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/adding%20tasks.png)
 After deleting the task:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/deleting%20tasks.png)
+
+How the task is added. The tasks added will append at the last as shown in the image.
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/adding%20tasks.png)
+
 
 Task 2:
 
