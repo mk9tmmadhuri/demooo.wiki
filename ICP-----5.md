@@ -10,13 +10,13 @@ The output of the task is as shown:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/adding%20tasks.png)
 
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/date%20picker.png)
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/Application.png)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/date%20picker.png)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/completing%20task.png)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/Application.png)
-
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/deleting%20tasks.png)
 
