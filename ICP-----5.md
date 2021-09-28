@@ -26,6 +26,10 @@ How the task is added. The tasks added will append at the last as shown in the i
 
 Task 2:
 
+The timer is started by default.
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/timer.png)
+
+We can select the date by accessing the calendar as shown
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-5/Screenshots/date%20picker.png)
