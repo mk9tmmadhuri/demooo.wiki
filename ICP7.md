@@ -32,9 +32,7 @@ I have also added the edit functionality for updating the values of book details
 
 The output snippets for creating, editing and deleting the book details is as shown:
 
-
-
- 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w4.PNG)
 
  
 
