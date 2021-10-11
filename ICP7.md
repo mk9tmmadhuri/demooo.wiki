@@ -34,6 +34,8 @@ The output snippets for creating, editing and deleting the book details is as sh
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w4.PNG)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w5.PNG)
+
  
 
 
@@ -49,8 +51,6 @@ The output snippets for creating, editing and deleting the book details is as sh
 
 
 
-Below is the html code for edit details module
- 
 
 
 
