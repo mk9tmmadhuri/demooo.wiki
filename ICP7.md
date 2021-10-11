@@ -22,7 +22,7 @@ We can run using npm run start and navigate to local host : http://localhost:300
 
 I have added published year information as a extension for the source code. Related code work snippet and the result is as follows
 
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w1.PNG)
 
 
 I have also added the edit functionality for updating the values of book details which will check with the current values and update the book.
