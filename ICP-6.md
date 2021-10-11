@@ -15,9 +15,30 @@ Application will open browser to http://localhost:4200/ where you can view pageI
 All the source code is provided by the instructor.
 **Task 1**
 Create another application in Angular using EDAMAM API to search and display recipes
+
+
+
+
 UI displays recipes name, serving size, calories, diet type, and list of ingredients
+
+
+
+
+
 **Task 2**
 Create an application in Angular using Foursquare API to display nearby restaurants.
+
+
+
+
 UI displays restaurant name, location and link to map.
+
+
+
+
+
 Relevant code snippets and outputs:
-In this we just getvenue method to get the searched information using API.
+In this we just use  getvenue method to get the searched information using API.
+
+
+
