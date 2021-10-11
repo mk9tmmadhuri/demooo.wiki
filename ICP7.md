@@ -24,6 +24,7 @@ I have added published year information as a extension for the source code. Rela
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w1.PNG)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/icp%207/documents/w22.PNG)
 
 I have also added the edit functionality for updating the values of book details which will check with the current values and update the book.
 
