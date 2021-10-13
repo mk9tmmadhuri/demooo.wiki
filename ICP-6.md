@@ -17,7 +17,7 @@ All the source code is provided by the instructor.
 
 **Task 1**
 
-Create another application in Angular using EDAMAM API to search and display recipes
+Create another application in Angular using EDAMAM API to search and display recipes. I have the static webpage for my search recepies. I have just added  the "contact us " information and made by webpage dynamic.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/information.jpeg)
 
@@ -33,7 +33,7 @@ UI displays recipes name, serving size, calories, diet type, and list of ingredi
 
 Create an application in Angular using Foursquare API to display nearby restaurants.
 
-
+In this getvenue method plays a crucial role. The process of getting map for the restaurants is the in-build tag.
 
 
 UI displays restaurant name, location and link to map.
