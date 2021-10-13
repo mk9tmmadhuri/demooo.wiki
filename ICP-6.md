@@ -25,7 +25,7 @@ Create another application in Angular using EDAMAM API to search and display rec
 UI displays recipes name, serving size, calories, diet type, and list of ingredients
 
 
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/output%201.jpeg)
 
 
 **Task 2**
