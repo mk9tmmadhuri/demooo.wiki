@@ -19,6 +19,7 @@ All the source code is provided by the instructor.
 
 Create another application in Angular using EDAMAM API to search and display recipes
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/information.jpeg)
 
 
 
