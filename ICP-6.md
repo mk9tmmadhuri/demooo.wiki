@@ -46,5 +46,6 @@ UI displays restaurant name, location and link to map.
 Relevant code snippets and outputs:
 In this we just use  getvenue method to get the searched information using API.
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/code%201.jpeg)
 
 
