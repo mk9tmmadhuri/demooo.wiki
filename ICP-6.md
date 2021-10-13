@@ -50,4 +50,6 @@ In this we just use  getvenue method to get the searched information using API.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/code%202.jpeg)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/code%203.jpeg)
+
 
