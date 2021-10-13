@@ -38,7 +38,7 @@ Create an application in Angular using Foursquare API to display nearby restaura
 UI displays restaurant name, location and link to map.
 
 
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP-6/images/output%202.jpeg)
 
 
 Relevant code snippets and outputs:
