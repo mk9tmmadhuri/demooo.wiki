@@ -28,7 +28,11 @@ Relevant code work is as follows:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c5.png)
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c6.png)
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c7.png)
+
+
 
 The output is as follows:
 
