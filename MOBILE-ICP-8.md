@@ -17,9 +17,12 @@ Task:
 The objective of this task is to create a login page.
 
 Relevant code work is as follows:
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c1.png)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c2.png)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c3.png)
 
 
 The output is as follows:
