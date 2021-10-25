@@ -1,0 +1,53 @@
+Partner Name: Hari Sagar Velugula
+
+Team ID:
+
+In this ICP, We are doing Mobile Programming. I have installed different software platforms to perform my mobile tasks.
+
+Firstly, I have installed java run time environment using :
+
+Secondly, install android studio using
+
+After going through all the installation steps and setting up environment variables for java move to android and complete the installation using the guide provided by the instructor select pixels accordingly and create a new project.
+
+
+
+Task:
+
+The objective of this task is to create a login page.
+
+Relevant code work is as follows:
+
+
+The output is as follows:
+
+
+
+Create a logout page. The relevant code snippet is as follows
+
+
+
+
+
+
+
+
+
+The output is as shown:
+
+
+
+
+Video url:
+
+
+
+ICP link:
+
+
+
+
+
+
+
+
