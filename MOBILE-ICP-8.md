@@ -14,9 +14,16 @@ After going through all the installation steps and setting up environment variab
 
 Task:
 
-The objective of this task is to create a login page.
+**The objective of this task is to create a login page.**
 
-Relevant code work is as follows:
+In this task, I have created login page and password for a home page for logging in to the application. Firstly, I have converted that text area to string because java takes character as a string. 
+
+Secondly, I have used ".equal" method to set my username and password.
+
+Drag and drop the button for "login" also text area for username and password.
+
+
+**Relevant code work is as follows:**
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c1.png)
 
@@ -28,6 +35,12 @@ Relevant code work is as follows:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c5.png)
 
+
+
+Create a logout page. The relevant code snippet is as follows
+
+In the view activity, I have created a "logout" button.
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c6.png)
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/ICP%208/IMAGES/c7.png)
@@ -36,26 +49,8 @@ Relevant code work is as follows:
 
 
 
-The output is as follows:
 
-
-
-Create a logout page. The relevant code snippet is as follows
-
-
-
-
-
-
-
-
-
-The output is as shown:
-
-
-
-
-Video url:
+Video url: https://youtu.be/YWe9Wc2Zquc
 
 
 
