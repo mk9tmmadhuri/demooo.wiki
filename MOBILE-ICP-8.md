@@ -54,7 +54,7 @@ Video url: https://youtu.be/YWe9Wc2Zquc
 
 
 
-ICP link:
+ICP link: https://github.com/mk9tmmadhuri/demooo/tree/main/ICP%208
 
 
 
