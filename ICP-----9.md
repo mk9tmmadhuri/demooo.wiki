@@ -31,8 +31,9 @@ The main activity i.e., ordering button XML code is as shown:
 
 The summary button XML is as shown in the image below.
 
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/summary%20xml.PNG)
 
 The output of the task is as follows:
+
 
 
