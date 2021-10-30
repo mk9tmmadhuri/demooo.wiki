@@ -13,6 +13,11 @@ To do the above task, we require an email intent for order summary. The code to 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/main.PNG)
 
 
+The summary button code is as follows:
+
+
+
+
 The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically. 
 
 In addition to that we have also used Text view to display the text of order summary.
