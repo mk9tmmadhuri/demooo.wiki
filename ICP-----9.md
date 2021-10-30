@@ -1,4 +1,11 @@
- In this ICP, The task is to create a pizza order and send the summary to email.
+Team - 40
+
+Partner Name: Hari Sagar Velugula 
+
+
+
+
+In this ICP, The task is to create a pizza order and send the summary to email.
 
 
 Firstly, The task given in this particular ICP is to understand the given starter code.
