@@ -35,5 +35,27 @@ The summary button XML is as shown in the image below.
 
 The output of the task is as follows:
 
+https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%201.PNG
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%202.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%203.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%204.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%205.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%206.PNG)
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/output%207.PNG)
+
+
+
+The GitHub link for the task is : 
+
+https://github.com/mk9tmmadhuri/demooo/tree/main/Micp2
+
+The video explanation of the task is:
+
 
 
