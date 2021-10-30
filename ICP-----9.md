@@ -11,7 +11,9 @@ To do the above task, we require an email intent for order summary. The code to 
 
 
 
-The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically.
+The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically. 
+
+In addition to that we have also used Text view to display the text of order summary.
 
 
 The xml code and the related work images is as follows:
