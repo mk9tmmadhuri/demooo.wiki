@@ -24,3 +24,15 @@ In addition to that we have also used Text view to display the text of order sum
 
 
 The xml code and the related work images is as follows:
+
+The main activity i.e., ordering button XML code is as shown:
+
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/pizza%20xml.PNG)
+
+The summary button XML is as shown in the image below.
+
+
+
+The output of the task is as follows:
+
+
