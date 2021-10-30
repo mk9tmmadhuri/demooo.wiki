@@ -1,0 +1,17 @@
+ In this ICP, The task is to create a pizza order and send the summary to email.
+
+
+Firstly, The task given in this particular ICP is to understand the given starter code.
+
+
+In addition to that code add two buttons one button gives the summary of the order can call as summary button and the other button is to provide the order through email can called as order button.
+
+
+To do the above task, we require an email intent for order summary. The code to make the buttons work is as follows:
+
+
+
+The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically.
+
+
+The xml code and the related work images is as follows:
