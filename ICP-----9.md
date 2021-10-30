@@ -10,6 +10,8 @@ In addition to that code add two buttons one button gives the summary of the ord
 To do the above task, we require an email intent for order summary. The code to make the buttons work is as follows:
 
 
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/main.PNG)
+
 
 The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically. 
 
