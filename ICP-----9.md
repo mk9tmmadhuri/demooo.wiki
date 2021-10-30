@@ -16,9 +16,6 @@ To do the above task, we require an email intent for order summary. The code to 
 The summary button code is as follows:
 
 
-https://github.com/mk9tmmadhuri/demooo/blob/main/Micp2/images/summary%20xml.PNG
-
-
 
 The layout we used in this ICP is linear layout which aligns all the elements in a single direction i.e., either horizontally or vertically. 
 
