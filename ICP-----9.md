@@ -2,7 +2,21 @@ Team - 40
 
 Partner Name: Hari Sagar Velugula 
 
+**Task objective**:
 
+The aim of the task is to create a display message and to get an access to email in order to place the order.
+
+**Summary**:
+
+The overall summary of this ICP is to create a intent which is an messaging object we can use to request an action from another app component. We have 
+
+also used edittext view to retrieve the input from an user. By using all these objects, we have created an pizza ordered app along with the toppings and 
+
+also the quantity and after that linking an email account and placing the order summary and also the price details. Sending all these details along with 
+
+the final message and extra information.
+
+**Steps involved in this ICP**:
 
 
 In this ICP, The task is to create a pizza order and send the summary to email.
