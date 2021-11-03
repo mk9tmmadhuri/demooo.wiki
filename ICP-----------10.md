@@ -30,7 +30,7 @@ Relevant code work is as follows:
 
 TODO 1: Create a URL from the requestURL string and make a GET request to it.
 
-
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%201.PNG)
 
 TODO 2: Read from the URL connection and store it as a string(It is a JSON response).
 
