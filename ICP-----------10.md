@@ -39,6 +39,8 @@ Relevant code work is as follows:
 
 * TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object which we can extract the values of "mag", "place", time", and "URL" for every earthquake and create corresponding earthquake objects. Add those earthquake objects to list(earthquakes) and return it.
 
+In this **ListView** is a view which groups many elements and display them in a vertical scrollable list. We can directly insert them using an adapter which pulls content from the source .
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%2033.PNG)
 
 * TODO 5 : Set the permission for internet while using API.
@@ -55,3 +57,14 @@ The Output of the tasks is as shown below:
 * Task 2:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/op%202.PNG)
+
+
+
+The overview of ICP is:
+
+we have learned android development with JSON data from API's, parsing JSON data, and used list view.
+The source code GitHub Repository:
+* https://github.com/mk9tmmadhuri/demooo/tree/main/mob%20ICP%2010
+
+The video description of this ICP:
+* 
