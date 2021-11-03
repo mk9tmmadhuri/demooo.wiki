@@ -29,27 +29,29 @@ Relevant code work is as follows:
  ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%202.PNG)
 
 
-TODO 1: Create a URL from the requestURL string and make a GET request to it.
+* TODO 1: Create a URL from the requestURL string and make a GET request to it.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%203.PNG)
 
-TODO 2: Read from the URL connection and store it as a string(It is a JSON response).
+* TODO 2: Read from the URL connection and store it as a string(It is a JSON response).
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%201.PNG)
 
-TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object which we can extract the values of "mag", "place", time", and "URL" for every earthquake and create corresponding earthquake objects. Add those earthquake objects to list(earthquakes) and return it.
+* TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object which we can extract the values of "mag", "place", time", and "URL" for every earthquake and create corresponding earthquake objects. Add those earthquake objects to list(earthquakes) and return it.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%2033.PNG)
 
-TODO 5 : Set the permission for internet while using API.
+* TODO 5 : Set the permission for internet while using API.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%205.PNG)
 
 The Output of the tasks is as shown below:
 
+* Task 1:
+
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/op1.PNG)
 
 
-Task 2:
+* Task 2:
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/op%202.PNG)
