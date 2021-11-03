@@ -18,8 +18,9 @@ It has 2 steps mainly:
  
 In order to accomplish the task we need to use the API. API is an software intermediary which allows two applications to have an interaction with each 
 other.
-   The API we used for this task is: **https://earthquake.usgs.gov/fdsnws/event/1/1**  to fetch the information when the user wants to get an additional 
-   information.
+   
+The API we used for this task is: **https://earthquake.usgs.gov/fdsnws/event/1/1**  to fetch the information when the user wants to get an additional 
+information.
 
 Relevant code work is as follows:
 
