@@ -1,8 +1,11 @@
 
-                                                             ICP--10
-                                                                                                                                      ICP Team-40
+                                                     **ICP -----10**
 
-                                                                                                                      partner name: Hari Sagar Velugula
+
+ ICP Team-40
+
+ Partner name: Hari Sagar Velugula                                                     
+                                                                                                                                  
          
 
 In this ICP, we are working on some java elements and also understanding the crucial aspects of android such as fetching JSON data from API's etc.
