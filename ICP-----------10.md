@@ -30,17 +30,17 @@ Relevant code work is as follows:
 
 TODO 1: Create a URL from the requestURL string and make a GET request to it.
 
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%201.PNG)
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%203.PNG)
 
 TODO 2: Read from the URL connection and store it as a string(It is a JSON response).
 
-![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%203.PNG)
+![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%201.PNG)
 
 TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object which we can extract the values of "mag", "place", time", and "URL" for every earthquake and create corresponding earthquake objects. Add those earthquake objects to list(earthquakes) and return it.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%2033.PNG)
 
-TODO 5 : 
+TODO 5 : Activate the internet connection for parsing.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%205.PNG)
 
