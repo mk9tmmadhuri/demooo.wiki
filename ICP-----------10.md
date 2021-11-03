@@ -1,3 +1,10 @@
+
+                                                             **ICP--10**
+                                                                                                                                      ICP Team-40
+
+                                                                                                                      partner name: Hari Sagar Velugula
+         
+
 In this ICP, we are working on some java elements and also understanding the crucial aspects of android such as fetching JSON data from API's etc.
 
 **OBJECTIVE**
@@ -63,6 +70,17 @@ The Output of the tasks is as shown below:
 The overview of ICP is:
 
 we have learned android development with JSON data from API's, parsing JSON data, and used list view.
+
+Programming elements:
+
+* ListView.
+
+* Adapter.
+
+* RESTful Services (API).
+
+* Multi-Threading.
+
 The source code GitHub Repository:
 * https://github.com/mk9tmmadhuri/demooo/tree/main/mob%20ICP%2010
 
