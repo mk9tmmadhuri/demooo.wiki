@@ -41,7 +41,7 @@ TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object 
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%2033.PNG)
 
-TODO 5 : Activate the internet connection for parsing.
+TODO 5 : Set the permission for internet while using API.
 
 ![](https://github.com/mk9tmmadhuri/demooo/blob/main/mob%20ICP%2010/images/todo%205.PNG)
 
