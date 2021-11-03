@@ -1,5 +1,5 @@
 
-                                                             **ICP--10**
+                                                             ICP--10
                                                                                                                                       ICP Team-40
 
                                                                                                                       partner name: Hari Sagar Velugula
@@ -19,9 +19,9 @@ Create an app in the Android Studio named earthquake by displaying recent earthq
 
 It has 2 steps mainly:
 
-     *  Main activity should display a list of information about earthquakes.
+      1. Main activity should display a list of information about earthquakes.
 
-     * When the user clicks the specified earthquake. It must be redirected to the webpage of USGS, with more information about the specific earthquake.
+      2.  When the user clicks the specified earthquake. It must be redirected to the webpage of USGS, with more information about the specific earthquake.
  
 In order to accomplish the task we need to use the API. API is an software intermediary which allows two applications to have an interaction with each 
 other.
