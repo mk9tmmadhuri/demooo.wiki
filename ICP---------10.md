@@ -1,0 +1,59 @@
+In this ICP, we are working on some java elements and also understanding the crucial aspects of android such as fetching JSON data from API's etc.
+
+**OBJECTIVE**
+
+The objective of the task is to display the recent earthquake information. We have 2 tasks in this ICP. In first task, in the main activity there should be a list of earthquakes with some information such as place, date and time.
+
+In the second task, the user must be redirected to USGS webpage.
+
+**Steps involved in this ICP:**
+
+Create an app in the Android Studio named earthquake by displaying recent earthquake information.
+
+It has 2 steps mainly:
+
+     *  Main activity should display a list of information about earthquakes.
+
+     * When the user clicks the specified earthquake. It must be redirected to the webpage of USGS, with more information about the specific earthquake.
+ 
+In order to accomplish the task we need to use the API. API is an software intermediary which allows two applications to have an interaction with each 
+
+other.
+   **The API we used for this task is: https://earthquake.usgs.gov/fdsnws/event/1/1** to fetch the information when the user wants to get an additional 
+
+information.
+
+Relevant code work is as follows:
+
+* TODO 4:  Firstly, create a new intent to view the earthquake URL. Send the new intent to launch a new activity.
+
+
+
+
+
+TODO 1: Create a URL from the requestURL string and make a GET request to it.
+
+
+TODO 2: Read from the URL connection and store it as a string(It is a JSON response).
+
+
+TODO 3: Parse the JSON Response string obtained in TODO step 2 into JSON object which we can extract the values of "mag", "place", time", and "URL" for 
+
+every earthquake and create corresponding earthquake objects. Add those earthquake objects to list(earthquakes) and return it.
+
+
+
+
+
+
+
+
+
+
+
+The Output of the tasks is as shown below:
+
+
+
+
+  
