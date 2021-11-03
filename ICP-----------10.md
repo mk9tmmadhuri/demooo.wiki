@@ -70,7 +70,7 @@ The Output of the tasks is as shown below:
 
 
 
-The overview of ICP is:
+**The overview of ICP is**:
 
 we have learned android development with JSON data from API's, parsing JSON data, and used list view.
 
